@@ -1,0 +1,30 @@
+
+div{
+    color: #050202;
+    background-color: rgb(236, 144, 5);
+    margin: 10px;
+    font-size: 100px;
+    padding: 20px;
+    width: 1000px;
+     height: 500px;
+     border: 20px solid;
+      background-position: top right;
+    background-image: url("1.PNG");
+        background-attachment: scroll;
+}
+.d{
+    color: #0c0404;
+    font-size: 100px;
+    background-color: rgb(205, 255, 218);
+        margin: 10px;
+        padding: 20px;
+        text-align: center;
+        width: 500px;
+        height: 500px;
+        border: 12px dashed;
+        background-image: url("./IMG_20240816_073409_1.jpg");
+        background-repeat: no-repeat;
+        background-attachment: scroll;
+
+}
+ 
